@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login | Shaxsiy Messenjer</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body class="page-auth">
+    <div class="auth">
+      <div class="auth-card">
+        <div class="auth-header">
+          <p class="brand">Suhbat</p>
+          <h1>Kirish</h1>
+          <p class="muted">Profilingizga kiring</p>
+        </div>
+
+        {% if error %}
+          <div class="error">{{ error }}</div>
+        {% endif %}
+
+        <form method="post" class="form">
+          <label>
+            Username
+            <input name="username" type="text" required minlength="3" />
+          </label>
+          <label>
+            Parol
+            <input name="password" type="password" required minlength="6" />
+          </label>
+          <button type="submit" class="button full">Kirish</button>
+        </form>
+
+        <p class="muted">Akkauntingiz yo'qmi? <a href="/register">Ro'yxatdan o'ting</a></p>
+      </div>
+      <div class="auth-aside">
+        <h2>Tezkor va xavfsiz suhbat</h2>
+        <p>Parol bilan himoyalangan kirish va aniq interfeys.</p>
+        <ul>
+          <li>Minimal dizayn</li>
+          <li>Tez yuklanish</li>
+          <li>Mobilga mos</li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>

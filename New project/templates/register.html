@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ro'yxatdan o'tish | Shaxsiy Messenjer</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body class="page-auth">
+    <div class="auth">
+      <div class="auth-card">
+        <div class="auth-header">
+          <p class="brand">Suhbat</p>
+          <h1>Ro'yxatdan o'tish</h1>
+          <p class="muted">Yangi profil yarating</p>
+        </div>
+
+        {% if error %}
+          <div class="error">{{ error }}</div>
+        {% endif %}
+
+        <form method="post" class="form">
+          <label>
+            Username
+            <input name="username" type="text" required minlength="3" />
+          </label>
+          <label>
+            Parol
+            <input name="password" type="password" required minlength="6" />
+          </label>
+          <button type="submit" class="button full">Ro'yxatdan o'tish</button>
+        </form>
+
+        <p class="muted">Profilingiz bor-mi? <a href="/login">Login</a></p>
+      </div>
+      <div class="auth-aside">
+        <h2>Profil yaratish oson</h2>
+        <p>Bir daqiqada ro'yxatdan o'ting va chatni boshlang.</p>
+        <ul>
+          <li>Username + Parol</li>
+          <li>Darhol chat</li>
+          <li>Oddiy boshqaruv</li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>

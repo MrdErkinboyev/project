@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chat | Shaxsiy Messenjer</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body class="page-chat">
+    <div class="chat-shell">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <p class="brand">Suhbat</p>
+          <h2>Chatlar</h2>
+        </div>
+        <div class="user-card">
+          <div class="avatar">{{ username[0]|upper }}</div>
+          <div>
+            <p class="user-name">{{ username }}</p>
+            <p class="muted">Onlayn</p>
+          </div>
+        </div>
+        <nav class="channel-list">
+          <button class="channel active">Umumiy xona</button>
+          <button class="channel">O'rtog'lar</button>
+          <button class="channel">Guruh</button>
+        </nav>
+        <a class="logout" href="/logout">Chiqish</a>
+      </aside>
+
+      <main class="chat-main">
+        <header class="chat-header">
+          <div>
+            <h1>Umumiy xona</h1>
+            <p class="muted">Hamma xabarlar shu yerda</p>
+          </div>
+          <div class="chat-meta">
+            <span class="pill">{{ username }}</span>
+            <span class="pill ghost">Online</span>
+          </div>
+        </header>
+
+        <section id="messageList" class="messages"></section>
+
+        <form id="messageForm" class="composer">
+          <input
+            id="messageInput"
+            type="text"
+            placeholder="Xabar yozing..."
+            autocomplete="off"
+            maxlength="1000"
+            required
+          />
+          <button type="submit" class="button">Yuborish</button>
+        </form>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
